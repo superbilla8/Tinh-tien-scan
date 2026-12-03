@@ -402,4 +402,994 @@
       border: none;
       color: var(--primary);
       font-size: 12px;
-      font-weight:
+      font-weight: 600;
+      padding: 2px 0;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .btn-add-extra {
+      width: 100%;
+      padding: 13px;
+      border: 2px dashed var(--primary);
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    /* Step 5: Breakdown Bill */
+    .bill-section {
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+    .bill-section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .bill-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .bill-tier {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #475569;
+      padding-left: 10px;
+      margin: 2px 0;
+    }
+    .bill-total-box {
+      background: var(--success-bg);
+      border: 1.5px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .bill-total-label {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--success);
+    }
+    .bill-total-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--success);
+    }
+
+    /* Step 6: Action Buttons */
+    .action-bar {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .btn-reset {
+      padding: 15px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .btn-save-order {
+      padding: 15px;
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
+    }
+    .btn-save-order:active {
+      transform: scale(0.99);
+    }
+
+    /* Tab 2: Revenue & Settings */
+    .summary-banner {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .summary-banner h3 {
+      margin: 0 0 4px 0;
+      font-size: 13px;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+    .summary-banner .big-num {
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .btn-export {
+      width: 100%;
+      padding: 14px;
+      background: var(--success);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .order-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+    .order-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6px;
+    }
+    .order-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+    .order-badge.guest {
+      background: #f1f5f9;
+      color: #475569;
+    }
+    .order-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .order-details {
+      font-size: 13px;
+      color: #334155;
+      line-height: 1.45;
+      background: #f8fafc;
+      padding: 8px;
+      border-radius: 8px;
+      margin: 6px 0;
+    }
+    .order-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 6px;
+    }
+    .order-total {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--success);
+    }
+    .btn-del-order {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Price Settings */
+    .price-group-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 12px 0 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .price-input {
+      width: 110px;
+      padding: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: right;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 99px;
+      font-size: 14px;
+      font-weight: 600;
+      z-index: 999;
+      transition: transform 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      white-space: nowrap;
+    }
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <h1 class="header-title">📄 Tính Tiền Scan Hồ Sơ</h1>
+    <span id="netStatus" class="offline-badge">Sẵn sàng Offline</span>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('calc', this)">🧮 Tính tiền</button>
+    <button class="tab-btn" onclick="switchTab('ledger', this)">📒 Sổ & Cài đặt giá</button>
+  </div>
+</header>
+
+<div class="container">
+  <!-- TAB 1: TÍNH TIỀN -->
+  <div id="tab-calc" class="tab-content active">
+    
+    <!-- Bước 1 -->
+    <div class="card">
+      <div class="step-title">Bước 1: Phân loại khách hàng</div>
+      <div class="cust-grid">
+        <button type="button" id="btn-guest" class="cust-btn active" onclick="setCustomerType('guest')">Khách vãng lai</button>
+        <button type="button" id="btn-regular" class="cust-btn" onclick="setCustomerType('regular')">Khách quen</button>
+      </div>
+      <input type="text" id="custName" class="input-text" placeholder="Tên khách / Ghi chú đơn (không bắt buộc)..." />
+    </div>
+
+    <!-- Bước 2 -->
+    <div class="card">
+      <div class="step-title">Bước 2: Nhập số lượng tờ scan</div>
+      
+      <!-- Giấy thường -->
+      <div class="counter-row">
+        <div class="counter-label">
+          <span>Số tờ giấy thường</span>
+          <span id="normalQuickPrice" style="color:var(--primary); font-size:14px;">0 đ</span>
+        </div>
+        <div class="counter-controls">
+          <button type="button" class="btn-step" onclick="adjustSheets('normal', -1)">−</button>
+          <input type="number" id="normalSheets" class="input-num" value="0" min="0" inputmode="numeric" oninput="calculateAll()" onfocus="if(this.value=='0')this.value=''" onblur="if(this.value=='')this.value='0';calculateAll()" />
+          <button type="button" class="btn-step" onclick="adjustSheets('normal', 1)">+</button>
+        </div>
+        <div class="quick-add-pills">
+          <button type="button" class="pill-btn" onclick="adjustSheets('normal', 10)">+10</button>
+          <button type="button" class="pill-btn" onclick="adjustSheets('normal', 50)">+50</button>
+          <button type="button" class="pill-btn" onclick="adjustSheets('normal', 100)">+100</button>
+          <button type="button" class="pill-btn" onclick="setSheets('normal', 0)">Xóa</button>
+        </div>
+      </div>
+
+      <!-- Giấy ép plastic -->
+      <div class="counter-row">
+        <div class="counter-label">
+          <span>Số tờ giấy ép plastic</span>
+          <span id="plasticQuickPrice" style="color:var(--primary); font-size:14px;">0 đ</span>
+        </div>
+        <div class="counter-controls">
+          <button type="button" class="btn-step" onclick="adjustSheets('plastic', -1)">−</button>
+          <input type="number" id="plasticSheets" class="input-num" value="0" min="0" inputmode="numeric" oninput="calculateAll()" onfocus="if(this.value=='0')this.value=''" onblur="if(this.value=='')this.value='0';calculateAll()" />
+          <button type="button" class="btn-step" onclick="adjustSheets('plastic', 1)">+</button>
+        </div>
+        <div class="quick-add-pills">
+          <button type="button" class="pill-btn" onclick="adjustSheets('plastic', 5)">+5</button>
+          <button type="button" class="pill-btn" onclick="adjustSheets('plastic', 10)">+10</button>
+          <button type="button" class="pill-btn" onclick="adjustSheets('plastic', 20)">+20</button>
+          <button type="button" class="pill-btn" onclick="setSheets('plastic', 0)">Xóa</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bước 3 -->
+    <div class="card">
+      <div class="step-title">Bước 3: Phí giao / nhận hồ sơ</div>
+      <label class="toggle-row">
+        <div>
+          <div class="toggle-label">Có đi giao/nhận hồ sơ</div>
+          <div class="toggle-sub">Tự động cộng thêm 20.000 đ vào đơn</div>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="deliveryToggle" onchange="calculateAll()" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </div>
+
+    <!-- Bước 4 -->
+    <div class="card">
+      <div class="step-title">Bước 4: Dịch vụ phát sinh khác</div>
+      
+      <!-- Nút chọn nhanh các dịch vụ đã lưu -->
+      <div id="quickPresetsContainer" class="quick-services-wrap"></div>
+
+      <!-- Danh sách dòng phát sinh đang nhập -->
+      <div id="extraServicesList"></div>
+
+      <button type="button" class="btn-add-extra" onclick="addExtraServiceRow()">+ Thêm dịch vụ phát sinh</button>
+    </div>
+
+    <!-- Bước 5 -->
+    <div class="card">
+      <div class="step-title">Bước 5: Bảng kê chi tiết & Thành tiền</div>
+      <div id="billBreakdown">
+        <div style="color:var(--muted); font-size:14px; text-align:center; padding:10px 0;">Chưa có dữ liệu tính tiền</div>
+      </div>
+      <div class="bill-total-box">
+        <span class="bill-total-label">TỔNG CỘNG THANH TOÁN</span>
+        <span id="grandTotalDisplay" class="bill-total-val">0 đ</span>
+      </div>
+
+      <!-- Bước 6 -->
+      <div class="action-bar">
+        <button type="button" class="btn-reset" onclick="resetForm()">Làm mới</button>
+        <button type="button" class="btn-save-order" onclick="saveOrder()">💾 Lưu vào sổ</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TAB 2: SỔ DOANH THU & CÀI ĐẶT GIÁ -->
+  <div id="tab-ledger" class="tab-content">
+    
+    <div class="summary-banner">
+      <div>
+        <h3>TỔNG DOANH THU ĐÃ LƯU</h3>
+        <div id="totalRevenueDisplay" class="big-num">0 đ</div>
+      </div>
+      <div style="text-align:right;">
+        <div id="totalOrdersCount" style="font-size:18px; font-weight:700;">0 đơn</div>
+        <div style="font-size:12px; opacity:0.85;">Lưu cục bộ trên máy</div>
+      </div>
+    </div>
+
+    <button type="button" class="btn-export" onclick="exportCSV()">📥 Xuất file sổ (.csv)</button>
+
+    <div class="card">
+      <div class="step-title">
+        <span>Danh sách đơn hàng đã lưu</span>
+        <button type="button" onclick="clearAllOrders()" style="border:none; background:none; color:var(--danger); font-size:12px; font-weight:700; cursor:pointer;">Xóa tất cả</button>
+      </div>
+      <div id="ordersListContainer"></div>
+    </div>
+
+    <!-- Cài đặt bảng giá lũy tiến -->
+    <div class="card">
+      <div class="step-title">
+        <span>⚙️ Cài đặt bảng giá lũy tiến (VNĐ/tờ)</span>
+        <button type="button" onclick="resetDefaultPrices()" style="border:none; background:none; color:var(--primary); font-size:12px; font-weight:700; cursor:pointer;">Mặc định</button>
+      </div>
+
+      <div class="price-group-title">1. Giấy thường - Khách vãng lai</div>
+      <div class="price-row"><span>Bậc 1 (99 tờ đầu: 1–99)</span><input type="number" id="p_ng_t1" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 2 (200 tờ tiếp: 100–299)</span><input type="number" id="p_ng_t2" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 3 (300 tờ tiếp: 300–599)</span><input type="number" id="p_ng_t3" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 4 (Từ tờ thứ 600 trở lên)</span><input type="number" id="p_ng_t4" class="price-input" /></div>
+
+      <div class="price-group-title">2. Giấy thường - Khách quen</div>
+      <div class="price-row"><span>Bậc 1 (99 tờ đầu: 1–99)</span><input type="number" id="p_nr_t1" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 2 (200 tờ tiếp: 100–299)</span><input type="number" id="p_nr_t2" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 3 (300 tờ tiếp: 300–599)</span><input type="number" id="p_nr_t3" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 4 (Từ tờ thứ 600 trở lên)</span><input type="number" id="p_nr_t4" class="price-input" /></div>
+
+      <div class="price-group-title">3. Giấy ép plastic - Khách vãng lai</div>
+      <div class="price-row"><span>Bậc 1 (19 tờ đầu: 1–19)</span><input type="number" id="p_pg_t1" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 2 (30 tờ tiếp: 20–49)</span><input type="number" id="p_pg_t2" class="price-input" /></div>
+      <div class="price-row"><span>Bậc 3 (Từ tờ thứ 50 trở lên)</span><input type="number" id="p_pg_t3" class="price-input" /></div>
+
+      <div class="price-group-title">4. Giấy ép plastic - Khách quen</div>
+      <div class="price-row"><span>Đồng giá mọi số lượng</span><input type="number" id="p_pr_flat" class="price-input" /></div>
+
+      <button type="button" class="btn-save-order" style="width:100%; margin-top:10px;" onclick="savePriceSettings()">💾 Lưu bảng giá mới</button>
+    </div>
+
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+  // --- STORAGE KEYS ---
+  const KEY_PRICES = 'scan_app_prices_v1';
+  const KEY_ORDERS = 'scan_app_orders_v1';
+  const KEY_PRESETS = 'scan_app_presets_v1';
+
+  // --- DEFAULT DATA ---
+  const DEFAULT_PRICES = {
+    ng_t1: 900, ng_t2: 750, ng_t3: 600, ng_t4: 500,
+    nr_t1: 700, nr_t2: 600, nr_t3: 500, nr_t4: 400,
+    pg_t1: 1500, pg_t2: 1200, pg_t3: 1000,
+    pr_flat: 1000
+  };
+
+  const DEFAULT_PRESETS = [
+    { name: 'In màu A4', price: 3000 },
+    { name: 'Đóng gáy xoắn', price: 15000 },
+    { name: 'Chỉnh sửa / Ghép file PDF', price: 10000 }
+  ];
+
+  // --- STATE ---
+  let customerType = 'guest'; // 'guest' | 'regular'
+  let prices = loadFromStorage(KEY_PRICES, DEFAULT_PRICES);
+  let orders = loadFromStorage(KEY_ORDERS, []);
+  let presets = loadFromStorage(KEY_PRESETS, DEFAULT_PRESETS);
+  let extraServices = [];
+  let lastCalculation = null;
+
+  // --- HELPERS ---
+  function loadFromStorage(key, fallback) {
+    try {
+      const data = localStorage.getItem(key);
+      return data ? JSON.parse(data) : JSON.parse(JSON.stringify(fallback));
+    } catch (e) {
+      return JSON.parse(JSON.stringify(fallback));
+    }
+  }
+
+  function saveToStorage(key, value) {
+    localStorage.setItem(key, JSON.stringify(value));
+  }
+
+  function formatVND(num) {
+    return Math.round(num).toLocaleString('vi-VN') + ' đ';
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(el._timer);
+    el._timer = setTimeout(() => el.classList.remove('show'), 2500);
+  }
+
+  // --- NAVIGATION ---
+  function switchTab(tabName, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + tabName).classList.add('active');
+    if (tabName === 'ledger') {
+      renderOrders();
+      loadPriceInputs();
+    }
+  }
+
+  // --- STEP 1: CUSTOMER TYPE ---
+  function setCustomerType(type) {
+    customerType = type;
+    document.getElementById('btn-guest').classList.toggle('active', type === 'guest');
+    document.getElementById('btn-regular').classList.toggle('active', type === 'regular');
+    calculateAll();
+  }
+
+  // --- STEP 2: SHEETS COUNTER ---
+  function adjustSheets(type, delta) {
+    const input = document.getElementById(type === 'normal' ? 'normalSheets' : 'plasticSheets');
+    let val = parseInt(input.value, 10) || 0;
+    val = Math.max(0, val + delta);
+    input.value = val;
+    calculateAll();
+  }
+
+  function setSheets(type, val) {
+    const input = document.getElementById(type === 'normal' ? 'normalSheets' : 'plasticSheets');
+    input.value = val;
+    calculateAll();
+  }
+
+  // --- STEP 4: EXTRA SERVICES ---
+  function renderPresets() {
+    const wrap = document.getElementById('quickPresetsContainer');
+    wrap.innerHTML = '';
+    presets.forEach((p, idx) => {
+      const chip = document.createElement('div');
+      chip.className = 'quick-srv-chip';
+      chip.innerHTML = `
+        <span onclick="addExtraServiceRow('${escapeHtml(p.name)}', ${p.price}, 1)">+ ${escapeHtml(p.name)} (${p.price.toLocaleString('vi-VN')}đ)</span>
+        <button type="button" title="Xóa mẫu này" onclick="deletePreset(${idx})">×</button>
+      `;
+      wrap.appendChild(chip);
+    });
+  }
+
+  function deletePreset(idx) {
+    presets.splice(idx, 1);
+    saveToStorage(KEY_PRESETS, presets);
+    renderPresets();
+  }
+
+  function saveRowAsPreset(id) {
+    const item = extraServices.find(x => x.id === id);
+    if (!item || !item.name.trim() || item.price <= 0) {
+      showToast('Vui lòng nhập tên và đơn giá > 0 trước khi lưu mẫu');
+      return;
+    }
+    const exists = presets.some(p => p.name.toLowerCase() === item.name.trim().toLowerCase() && p.price === item.price);
+    if (!exists) {
+      presets.push({ name: item.name.trim(), price: item.price });
+      saveToStorage(KEY_PRESETS, presets);
+      renderPresets();
+      showToast('Đã lưu thành nút chọn nhanh!');
+    } else {
+      showToast('Dịch vụ này đã có sẵn ở nút chọn nhanh');
+    }
+  }
+
+  function addExtraServiceRow(name = '', price = '', qty = 1) {
+    const id = Date.now() + Math.random();
+    extraServices.push({
+      id,
+      name,
+      price: price === '' ? 0 : Number(price),
+      qty: Number(qty) || 1
+    });
+    renderExtraServices();
+    calculateAll();
+  }
+
+  function removeExtraServiceRow(id) {
+    extraServices = extraServices.filter(x => x.id !== id);
+    renderExtraServices();
+    calculateAll();
+  }
+
+  function updateExtraField(id, field, value) {
+    const item = extraServices.find(x => x.id === id);
+    if (!item) return;
+    if (field === 'name') item.name = value;
+    if (field === 'price') item.price = Math.max(0, parseInt(value, 10) || 0);
+    if (field === 'qty') item.qty = Math.max(1, parseInt(value, 10) || 1);
+    calculateAll();
+  }
+
+  function adjustExtraQty(id, delta) {
+    const item = extraServices.find(x => x.id === id);
+    if (!item) return;
+    item.qty = Math.max(1, item.qty + delta);
+    renderExtraServices();
+    calculateAll();
+  }
+
+  function renderExtraServices() {
+    const container = document.getElementById('extraServicesList');
+    container.innerHTML = '';
+    extraServices.forEach(item => {
+      const div = document.createElement('div');
+      div.className = 'extra-item';
+      div.innerHTML = `
+        <div class="extra-top">
+          <input type="text" class="input-text" style="padding:9px 10px;" placeholder="Tên dịch vụ (VD: In màu, Đóng gáy...)" value="${escapeHtml(item.name)}" oninput="updateExtraField(${item.id}, 'name', this.value)" />
+          <button type="button" class="btn-icon-del" onclick="removeExtraServiceRow(${item.id})">✕</button>
+        </div>
+        <div class="extra-bottom">
+          <div>
+            <div style="font-size:11px; color:var(--muted); margin-bottom:2px;">Đơn giá (VNĐ)</div>
+            <input type="number" class="input-mini" style="text-align:right;" inputmode="numeric" placeholder="0" value="${item.price || ''}" oninput="updateExtraField(${item.id}, 'price', this.value)" />
+          </div>
+          <div>
+            <div style="font-size:11px; color:var(--muted); margin-bottom:2px;">Số lượng</div>
+            <div class="extra-qty-box">
+              <button type="button" class="btn-mini" onclick="adjustExtraQty(${item.id}, -1)">−</button>
+              <input type="number" class="input-mini" inputmode="numeric" value="${item.qty}" oninput="updateExtraField(${item.id}, 'qty', this.value)" />
+              <button type="button" class="btn-mini" onclick="adjustExtraQty(${item.id}, 1)">+</button>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn-save-preset" onclick="saveRowAsPreset(${item.id})">★ Lưu dịch vụ này làm nút chọn nhanh</button>
+      `;
+      container.appendChild(div);
+    });
+  }
+
+  function escapeHtml(str) {
+    return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  // --- STEP 5: PROGRESSIVE CALCULATION ---
+  function calcTieredNormal(qty, isRegular) {
+    if (qty <= 0) return { total: 0, tiers: [] };
+    const p1 = isRegular ? prices.nr_t1 : prices.ng_t1;
+    const p2 = isRegular ? prices.nr_t2 : prices.ng_t2;
+    const p3 = isRegular ? prices.nr_t3 : prices.ng_t3;
+    const p4 = isRegular ? prices.nr_t4 : prices.ng_t4;
+
+    let rem = qty;
+    const tiers = [];
+
+    // Bậc 1: 99 tờ đầu (1-99)
+    const t1 = Math.min(rem, 99);
+    if (t1 > 0) {
+      tiers.push({ label: `Bậc 1 (1–99): ${t1} tờ × ${p1.toLocaleString('vi-VN')}đ`, amount: t1 * p1 });
+      rem -= t1;
+    }
+    // Bậc 2: 200 tờ tiếp theo (100-299)
+    const t2 = Math.min(rem, 200);
+    if (t2 > 0) {
+      tiers.push({ label: `Bậc 2 (100–299): ${t2} tờ × ${p2.toLocaleString('vi-VN')}đ`, amount: t2 * p2 });
+      rem -= t2;
+    }
+    // Bậc 3: 300 tờ tiếp theo (300-599)
+    const t3 = Math.min(rem, 300);
+    if (t3 > 0) {
+      tiers.push({ label: `Bậc 3 (300–599): ${t3} tờ × ${p3.toLocaleString('vi-VN')}đ`, amount: t3 * p3 });
+      rem -= t3;
+    }
+    // Bậc 4: Từ tờ thứ 600 trở lên
+    if (rem > 0) {
+      tiers.push({ label: `Bậc 4 (≥600): ${rem} tờ × ${p4.toLocaleString('vi-VN')}đ`, amount: rem * p4 });
+    }
+
+    const total = tiers.reduce((sum, x) => sum + x.amount, 0);
+    return { total, tiers };
+  }
+
+  function calcTieredPlastic(qty, isRegular) {
+    if (qty <= 0) return { total: 0, tiers: [] };
+    if (isRegular) {
+      const amount = qty * prices.pr_flat;
+      return {
+        total: amount,
+        tiers: [{ label: `Đồng giá khách quen: ${qty} tờ × ${prices.pr_flat.toLocaleString('vi-VN')}đ`, amount }]
+      };
+    }
+
+    let rem = qty;
+    const tiers = [];
+
+    // Bậc 1: 19 tờ đầu (1-19)
+    const t1 = Math.min(rem, 19);
+    if (t1 > 0) {
+      tiers.push({ label: `Bậc 1 (1–19): ${t1} tờ × ${prices.pg_t1.toLocaleString('vi-VN')}đ`, amount: t1 * prices.pg_t1 });
+      rem -= t1;
+    }
+    // Bậc 2: 30 tờ tiếp theo (20-49)
+    const t2 = Math.min(rem, 30);
+    if (t2 > 0) {
+      tiers.push({ label: `Bậc 2 (20–49): ${t2} tờ × ${prices.pg_t2.toLocaleString('vi-VN')}đ`, amount: t2 * prices.pg_t2 });
+      rem -= t2;
+    }
+    // Bậc 3: Từ tờ thứ 50 trở lên
+    if (rem > 0) {
+      tiers.push({ label: `Bậc 3 (≥50): ${rem} tờ × ${prices.pg_t3.toLocaleString('vi-VN')}đ`, amount: rem * prices.pg_t3 });
+    }
+
+    const total = tiers.reduce((sum, x) => sum + x.amount, 0);
+    return { total, tiers };
+  }
+
+  function calculateAll() {
+    const isRegular = customerType === 'regular';
+    const normalQty = Math.max(0, parseInt(document.getElementById('normalSheets').value, 10) || 0);
+    const plasticQty = Math.max(0, parseInt(document.getElementById('plasticSheets').value, 10) || 0);
+    const hasDelivery = document.getElementById('deliveryToggle').checked;
+
+    const normalRes = calcTieredNormal(normalQty, isRegular);
+    const plasticRes = calcTieredPlastic(plasticQty, isRegular);
+    const deliveryFee = hasDelivery ? 20000 : 0;
+
+    const validExtras = extraServices.filter(x => x.name.trim() !== '' || x.price > 0).map(x => ({
+      name: x.name.trim() || 'Dịch vụ phát sinh',
+      price: x.price,
+      qty: x.qty,
+      amount: x.price * x.qty
+    }));
+    const extraTotal = validExtras.reduce((sum, x) => sum + x.amount, 0);
+
+    const grandTotal = normalRes.total + plasticRes.total + deliveryFee + extraTotal;
+
+    // Update quick indicators
+    document.getElementById('normalQuickPrice').textContent = formatVND(normalRes.total);
+    document.getElementById('plasticQuickPrice').textContent = formatVND(plasticRes.total);
+    document.getElementById('grandTotalDisplay').textContent = formatVND(grandTotal);
+
+    // Render breakdown
+    const billEl = document.getElementById('billBreakdown');
+    let html = '';
+
+    if (normalQty > 0) {
+      html += `<div class="bill-section">
+        <div class="bill-header"><span>📄 Giấy thường (${normalQty} tờ)</span><span>${formatVND(normalRes.total)}</span></div>
+        ${normalRes.tiers.map(t => `<div class="bill-tier"><span>• ${t.label}</span><span>${formatVND(t.amount)}</span></div>`).join('')}
+      </div>`;
+    }
+
+    if (plasticQty > 0) {
+      html += `<div class="bill-section">
+        <div class="bill-header"><span>🪪 Giấy ép plastic (${plasticQty} tờ)</span><span>${formatVND(plasticRes.total)}</span></div>
+        ${plasticRes.tiers.map(t => `<div class="bill-tier"><span>• ${t.label}</span><span>${formatVND(t.amount)}</span></div>`).join('')}
+      </div>`;
+    }
+
+    html += `<div class="bill-section">
+      <div class="bill-header"><span>🚚 Phí giao/nhận hồ sơ</span><span>${formatVND(deliveryFee)}</span></div>
+    </div>`;
+
+    if (validExtras.length > 0) {
+      html += `<div class="bill-section">
+        <div class="bill-header"><span>➕ Dịch vụ phát sinh</span><span>${formatVND(extraTotal)}</span></div>
+        ${validExtras.map(e => `<div class="bill-tier"><span>• ${escapeHtml(e.name)} (${e.qty} × ${e.price.toLocaleString('vi-VN')}đ)</span><span>${formatVND(e.amount)}</span></div>`).join('')}
+      </div>`;
+    }
+
+    billEl.innerHTML = html;
+
+    lastCalculation = {
+      customerType,
+      customerTypeLabel: isRegular ? 'Khách quen' : 'Khách vãng lai',
+      custName: document.getElementById('custName').value.trim(),
+      normalQty,
+      normalTotal: normalRes.total,
+      normalTiersText: normalRes.tiers.map(t => `${t.label} = ${t.amount.toLocaleString('vi-VN')}đ`).join(' | '),
+      plasticQty,
+      plasticTotal: plasticRes.total,
+      plasticTiersText: plasticRes.tiers.map(t => `${t.label} = ${t.amount.toLocaleString('vi-VN')}đ`).join(' | '),
+      deliveryFee,
+      extras: validExtras,
+      extrasText: validExtras.map(e => `${e.name} (${e.qty} x ${e.price.toLocaleString('vi-VN')}đ = ${e.amount.toLocaleString('vi-VN')}đ)`).join(' | '),
+      extraTotal,
+      grandTotal
+    };
+  }
+
+  // --- STEP 6: SAVE & RESET ---
+  function saveOrder() {
+    calculateAll();
+    if (!lastCalculation || lastCalculation.grandTotal <= 0) {
+      showToast('Đơn hàng đang trống (0 đ), chưa thể lưu!');
+      return;
+    }
+
+    const now = new Date();
+    const pad = n => String(n).padStart(2, '0');
+    const timestamp = `${pad(now.getDate())}/${pad(now.getMonth()+1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+    const orderRecord = {
+      id: Date.now(),
+      timestamp,
+      ...lastCalculation
+    };
+
+    orders.unshift(orderRecord);
+    saveToStorage(KEY_ORDERS, orders);
+    showToast('✅ Đã lưu đơn vào sổ doanh thu!');
+    resetForm();
+  }
+
+  function resetForm() {
+    document.getElementById('custName').value = '';
+    document.getElementById('normalSheets').value = '0';
+    document.getElementById('plasticSheets').value = '0';
+    document.getElementById('deliveryToggle').checked = false;
+    extraServices = [];
+    renderExtraServices();
+    calculateAll();
+  }
+
+  // --- TAB 2: LEDGER & CSV EXPORT ---
+  function renderOrders() {
+    const container = document.getElementById('ordersListContainer');
+    const totalRev = orders.reduce((sum, o) => sum + o.grandTotal, 0);
+    document.getElementById('totalRevenueDisplay').textContent = formatVND(totalRev);
+    document.getElementById('totalOrdersCount').textContent = `${orders.length} đơn`;
+
+    if (orders.length === 0) {
+      container.innerHTML = '<div style="text-align:center; color:var(--muted); padding:20px 0;">Chưa có đơn hàng nào được lưu.</div>';
+      return;
+    }
+
+    container.innerHTML = orders.map(o => `
+      <div class="order-item">
+        <div class="order-top">
+          <div>
+            <span class="order-badge ${o.customerType === 'guest' ? 'guest' : ''}">${o.customerTypeLabel}</span>
+            <strong style="margin-left:6px; font-size:15px;">${o.custName ? escapeHtml(o.custName) : 'Khách lẻ'}</strong>
+            <div class="order-meta">🕒 ${o.timestamp}</div>
+          </div>
+          <button type="button" class="btn-del-order" onclick="deleteOrder(${o.id})">Xóa</button>
+        </div>
+        <div class="order-details">
+          ${o.normalQty > 0 ? `<div>• Giấy thường: <b>${o.normalQty} tờ</b> → ${formatVND(o.normalTotal)}<br><small style="color:#64748b">${o.normalTiersText}</small></div>` : ''}
+          ${o.plasticQty > 0 ? `<div>• Ép plastic: <b>${o.plasticQty} tờ</b> → ${formatVND(o.plasticTotal)}<br><small style="color:#64748b">${o.plasticTiersText}</small></div>` : ''}
+          <div>• Phí giao/nhận: <b>${formatVND(o.deliveryFee)}</b></div>
+          ${o.extraTotal > 0 ? `<div>• Phát sinh (${formatVND(o.extraTotal)}): <small>${escapeHtml(o.extrasText)}</small></div>` : ''}
+        </div>
+        <div class="order-footer">
+          <span style="font-size:13px; color:var(--muted);">Tổng thanh toán:</span>
+          <span class="order-total">${formatVND(o.grandTotal)}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function deleteOrder(id) {
+    if (!confirm('Xóa đơn hàng này khỏi sổ?')) return;
+    orders = orders.filter(o => o.id !== id);
+    saveToStorage(KEY_ORDERS, orders);
+    renderOrders();
+    showToast('Đã xóa đơn hàng');
+  }
+
+  function clearAllOrders() {
+    if (orders.length === 0) return;
+    if (!confirm('Bạn có chắc chắn muốn xóa TOÀN BỘ lịch sử đơn hàng?')) return;
+    orders = [];
+    saveToStorage(KEY_ORDERS, orders);
+    renderOrders();
+    showToast('Đã xóa sạch sổ doanh thu');
+  }
+
+  function exportCSV() {
+    if (orders.length === 0) {
+      showToast('Sổ đang trống, không có dữ liệu để xuất!');
+      return;
+    }
+
+    const headers = [
+      'STT',
+      'Ngày giờ',
+      'Tên khách / Ghi chú',
+      'Loại khách',
+      'Số tờ giấy thường',
+      'Tiền giấy thường (VNĐ)',
+      'Chi tiết bậc giấy thường',
+      'Số tờ ép plastic',
+      'Tiền ép plastic (VNĐ)',
+      'Chi tiết bậc ép plastic',
+      'Phí giao nhận (VNĐ)',
+      'Chi tiết dịch vụ phát sinh',
+      'Tổng tiền phát sinh (VNĐ)',
+      'Tổng thanh toán (VNĐ)'
+    ];
+
+    const escapeCSV = (val) => {
+      const s = String(val ?? '');
+      if (s.includes('"') || s.includes(',') || s.includes('\n')) {
+        return `"${s.replace(/"/g, '""')}"`;
+      }
+      return s;
+    };
+
+    const rows = orders.map((o, index) => [
+      index + 1,
+      o.timestamp,
+      o.custName || 'Khách lẻ',
+      o.customerTypeLabel,
+      o.normalQty,
+      o.normalTotal,
+      o.normalTiersText || '0',
+      o.plasticQty,
+      o.plasticTotal,
+      o.plasticTiersText || '0',
+      o.deliveryFee,
+      o.extrasText || 'Không có',
+      o.extraTotal,
+      o.grandTotal
+    ].map(escapeCSV).join(','));
+
+    // Thêm dòng tổng kết cuối file
+    const sumNormal = orders.reduce((s, o) => s + o.normalQty, 0);
+    const sumNormalMoney = orders.reduce((s, o) => s + o.normalTotal, 0);
+    const sumPlastic = orders.reduce((s, o) => s + o.plasticQty, 0);
+    const sumPlasticMoney = orders.reduce((s, o) => s + o.plasticTotal, 0);
+    const sumDelivery = orders.reduce((s, o) => s + o.deliveryFee, 0);
+    const sumExtra = orders.reduce((s, o) => s + o.extraTotal, 0);
+    const sumGrand = orders.reduce((s, o) => s + o.grandTotal, 0);
+
+    rows.push([
+      '', 'TỔNG CỘNG', '', '',
+      sumNormal, sumNormalMoney, '',
+      sumPlastic, sumPlasticMoney, '',
+      sumDelivery, '', sumExtra, sumGrand
+    ].map(escapeCSV).join(','));
+
+    // UTF-8 BOM (\uFEFF) để Excel mở tiếng Việt không bị lỗi font
+    const csvContent = '\uFEFF' + headers.map(escapeCSV).join(',') + '\n' + rows.join('\n');
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+
+    const now = new Date();
+    const fileName = `So_Doanh_Thu_Scan_${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}.csv`;
+
+    const link = document.createElement('a');
+    link.href = url;
+    link.setAttribute('download', fileName);
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+    showToast('📥 Đang tải xuống file CSV...');
+  }
+
+  // --- PRICE SETTINGS ---
+  function loadPriceInputs() {
+    Object.keys(DEFAULT_PRICES).forEach(k => {
+      const el = document.getElementById('p_' + k);
+      if (el) el.value = prices[k];
+    });
+  }
+
+  function savePriceSettings() {
+    const updated = {};
+    Object.keys(DEFAULT_PRICES).forEach(k => {
+      const el = document.getElementById('p_' + k);
+      updated[k] = Math.max(0, parseInt(el.value, 10) || 0);
+    });
+    prices = updated;
+    saveToStorage(KEY_PRICES, prices);
+    calculateAll();
+    showToast('✅ Đã lưu bảng giá mới!');
+  }
+
+  function resetDefaultPrices() {
+    if (!confirm('Khôi phục bảng giá về mặc định ban đầu?')) return;
+    prices = JSON.parse(JSON.stringify(DEFAULT_PRICES));
+    saveToStorage(KEY_PRICES, prices);
+    loadPriceInputs();
+    calculateAll();
+    showToast('Đã khôi phục giá mặc định');
+  }
+
+  // --- OFFLINE & SERVICE WORKER ---
+  function updateOnlineStatus() {
+    const badge = document.getElementById('netStatus');
+    if (navigator.onLine) {
+      badge.textContent = '● Trực tuyến (Đã lưu cache)';
+    } else {
+      badge.textContent = '● Đang chạy Offline';
+    }
+  }
+  window.addEventListener('online', updateOnlineStatus);
+  window.addEventListener('offline', updateOnlineStatus);
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then(() => console.log('Service Worker registered'))
+        .catch(err => console.log('SW error:', err));
+    });
+  }
+
+  // --- INIT ---
+  renderPresets();
+  calculateAll();
+  updateOnlineStatus();
+</script>
+</body>
+</html>
