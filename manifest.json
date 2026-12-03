@@ -1,0 +1,19 @@
+{
+  "name": "Tính Tiền Dịch Vụ Scan Hồ Sơ",
+  "short_name": "Tính Tiền Scan",
+  "description": "Ứng dụng tính tiền dịch vụ scan hồ sơ lũy tiến và quản lý sổ doanh thu offline",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%231d4ed8'/%3E%3Cpath d='M152 96h156l84 84v236a24 24 0 0 1-24 24H152a24 24 0 0 1-24-24V120a24 24 0 0 1 24-24z' fill='%23ffffff'/%3E%3Cpath d='M308 96v84h84' fill='%2393c5fd'/%3E%3Crect x='176' y='230' width='160' height='22' rx='11' fill='%231d4ed8'/%3E%3Crect x='176' y='282' width='160' height='22' rx='11' fill='%231d4ed8'/%3E%3Crect x='176' y='334' width='104' height='22' rx='11' fill='%2315803d'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
